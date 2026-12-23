@@ -1,0 +1,507 @@
+body {
+    background-color: #111;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.top-position {
+    position: sticky;
+    gap: 10px;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    background: #0a0f1c;
+    padding: 8px;
+    overflow: visible;
+}
+
+.logo-img {
+    height: 85px;
+    width: auto;
+    margin-left: -7px;
+}
+
+.pe {
+    font-size: 20px;
+    color: #fff;
+    letter-spacing: 2px;
+    font-family: system-ui, -apple-system, 
+    BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 750;
+    margin-right: 37px;
+    margin-left: -7px;
+}
+
+.pe span {
+    color: #3a3af5;
+    margin-left: 4px;
+}
+
+@media (min-width: 780px) {
+     .pe {
+        margin-right: 770px;
+        font-size: 25px;
+     }
+     .logo-img {
+        height: 105x;
+     }
+}
+
+.bta {
+    border: none;
+    color: #fff;
+    height: 22px;
+    width: 70px;
+    background-color: #2131c2;
+    border-radius: 8px;
+}
+
+a {
+    text-decoration: none;
+    text-align: center;
+    padding-top: 5px;
+    align-items: center;
+    font-size: 14px;
+}
+
+#menuBtn {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    z-index: 1001;
+    cursor: pointer;
+    background-color: transparent;
+    gap: 10px;
+    font-size: 14px;
+    color: #fff;
+    border: none;
+}
+
+.bars {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.bars i {
+    position: static;
+    display: block;
+    width: 19px;
+    height: 2.5px;
+    background: #fff;
+    border-radius: 2px;
+}
+
+
+.menu-list {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    background-color: #0a0f1c;
+    z-index: 1000;
+
+
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 80px 30px 30px;
+    gap: 20px;
+    box-shadow: -4px 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.menu-list.show {
+    display: flex;
+} 
+
+.menu-list a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 12px 0;
+    border-bottom: 1px solid #333;
+}
+
+.menu-list a:hover {
+    color: #2131c2;
+}
+
+.header {
+    font-size: 20px;
+    margin-left: 22px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    margin-top: 30px;
+}
+
+.iframe-wrap {
+    width: 90%;
+    border-radius: 12px;
+    margin-left: 20px;
+    margin-right: 25px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.iframe-wrap iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+
+.boxy {
+    background: #003366;
+    padding: 20px;
+    color: #fff;
+}
+
+.hpn {
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.pix {
+    margin-top: -15px;
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    padding: 10px;
+}
+
+.img-ux {
+    height: 50px;
+    width: 50px;
+    margin-bottom: 25px;
+}
+
+@media (min-width: 768px) {
+    .grid-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+}
+
+.boxed-out {
+    background: url(images/laptop2.jpg);
+    background-position: center;
+    background-size: cover;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    border-radius: 50px;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.boxed-in {
+    background: #c6c6c6;
+    height: auto;
+    color: #111;
+    background-position: center;
+    background-size: cover;
+    aspect-ratio: 1 / 1;
+    padding: 22px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    padding-bottom: 30px;
+}
+
+.boxed-in p {
+    background-color: transparent;
+    color: #111;
+    border-left: 3px solid #111;
+    font-size: 14px;
+    padding: 12px;
+    padding-bottom: 7px;
+    font-weight: 550;
+    word-spacing: 3px;
+    line-height: 1.6;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.pa {
+    background-color: transparent;
+    color: #111;
+    border-left: 3px solid #111;
+    font-size: 14px;
+    padding: 12px;
+    padding-bottom: 7px;
+    font-weight: 550;
+    word-spacing: 3px;
+    line-height: 1.6;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.pm {
+    color: #000;
+    font-size: 15px;
+    font-weight: 600;
+    word-spacing: 2px;
+    line-height: 1.5;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.boxed-in .sp {
+    color: #111;
+    font-weight: 650;
+}
+
+.pnn p {
+    font-weight: 500;
+}
+
+@media (min-width: 780px) {
+    .boxed-in {
+        max-height: 550px;
+    }
+    .boxed-out {
+        max-height: 550px;
+  }
+}
+
+.pxs {
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #000;
+    margin-bottom: 30px;
+}
+
+.pxs span {
+    color: #003366;
+}
+
+.pxns {
+    font-weight: 550;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #000;
+    margin-bottom: 30px;
+    background-color: transparent;
+}
+
+
+.contact-box {
+    background: #c6c6c6;
+    height: auto;
+    color: #111;
+    padding: 40px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+}
+
+.con {
+    height: 22px;
+    background-color: #222;
+    border-radius: 20px;
+    padding: 10px;
+    padding-top: 15px;
+    padding-left: 17px;
+    color: #fff;
+}
+
+.contact-box p {
+    font-size: 14px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.sp {
+    font-weight: 600;
+    letter-spacing: normal;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.con a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.boxed {
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #16241c;
+    line-height: 1.6;
+    margin: 0;
+    background: #ddd;
+    padding: 20px;
+}
+
+.hod {
+    color: #112218;
+    border-left: 4px solid #212192;
+    padding-left: 12px;
+    font-size: 20px;
+    margin-top: 25px;
+    page-break-after: avoid;
+}
+
+
+
+.last-div {
+    display: none;
+ } 
+
+ @media (min-width: 768px) {
+    .last-div {
+        display: block;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+ }
+
+
+@media (max-width: 480px) {
+    .ugs-box {
+    height: 570px;
+    width: 100%;
+    background: url(images/ugs.jpg);
+    background-position: center;
+    background-size: cover;
+    aspect-ratio: 1 / 1;
+    margin-top: 20px;
+    margin-bottom: 40px;
+ }
+} 
+
+.ugx {
+    height: 40px;
+    width: 40px;
+    border-radius: 40px;
+}
+
+.btnaa {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 40px;
+}
+
+
+.btma {
+    color: #fff;
+    font-size: 14px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #003366;
+    border: none;
+    height: 25px;
+    width: 155px;
+    padding: 12px;
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+
+.footer {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #0a0f1c;
+}
+
+.imgx {
+    height: 65px;
+    width: auto;
+    border-radius: 12px;
+}
+
+.f-p {
+    color: #fff;
+}
+
+.headd2 {
+    font-size: 22px;
+    font-weight: bold;
+    font-family: Verdana, sans-serif;
+    margin-top: -10px;
+}
+
+.headd2 span {
+    color: #3a3af5;
+}
+
+.px {
+    font-size: 17px;
+    font-family: system-ui, -apple-system, 
+    BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 550;
+    word-spacing: 2px;
+    margin-top: -12px;
+}
+
+.btx {
+    font-size: 16.5px;
+    height: 30px;
+    color: #fff;
+    background-color: #2424f5;
+    width: 150px;
+    border: none;
+    cursor: pointer;
+}
+
+.btx a {
+    color: #fff;
+}
+
+.f-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: -8px;
+    align-self: start;
+    padding: 10px;
+}
+
+.icon .ion {
+    color: #fff;
+    font-size: 25px;
+}
+
+.ixon {
+    font-size: 20px;
+    padding-top: 10px;
+    color: #fff;
+    margin-left: 25px;
+}
+
+.hra {
+    font-weight: 550;
+    font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.para {
+    font-size: 14px;
+    font-family: sans-serif;
+}
+
+.second-row {
+    margin-top: 10px;
+}
+
+.link {
+    text-decoration: none;
+    color: #fff;
+}
+
+.unlimited {
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+    text-decoration-color: #0a0f1c;
+}
